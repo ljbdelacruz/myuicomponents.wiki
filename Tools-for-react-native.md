@@ -4,4 +4,4 @@ https://reactstudio.com/
 
 http://www.mock-server.com/
 
-/Users/laineljohndelacruz/Downloads/vs.zip
+https://drive.google.com/open?id=1B_ypEm3sgKqKHDgnvy7DxDbwtE-MH-GH
