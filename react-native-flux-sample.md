@@ -1,12 +1,19 @@
 import React, { Component } from 'react';
+
 import { AppRegistry, ActivityIndicator, StyleSheet, View } from 'react-native';
+
 import { Router, Scene } from 'react-native-router-flux';
 
 import Login from './app/src/Login';
+
 import Signup from './app/src/Signup';
+
 import SignupVerify from './app/src/SignupVerify';
+
 import ForgotPasswordOTP from './app/src/ForgotPasswordOTP';
+
 import ForgotPassword from './app/src/ForgotPassword';
+
 import Main from './app/src/Main';
 
 class MianClass extends Component {
