@@ -1,1 +1,2 @@
-Welcome to the myuicomponents wiki!
+Study How to integrate deepfake in app
+how to integrate tensorflow in training images
